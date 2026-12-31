@@ -94,6 +94,7 @@ h1 { font-size: clamp(2.5rem, 6.8vw, 5.6rem); font-weight: 800; max-width: 17ch;
 .filters button[aria-pressed="true"] { background: #fff; border-color: #fff; color: var(--ink); }
 .grid { display: flex; flex-wrap: wrap; gap: 1rem; }
 .grid > .card { flex: 1 1 calc((100% - 2rem) / 3); }
+.work-cta { justify-content: center; margin-top: 2rem; }
 .card { display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; padding: 1.7rem; border: 1px solid #ffffff17; border-radius: 18px; background: #181614; transition: transform .25s, border-color .25s, background .25s; }
 .card:hover { transform: translateY(-4px); border-color: rgba(232,69,58,.65); }
 .card-top { display: flex; justify-content: space-between; gap: 1rem; font-size: .68rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: #ff7268; }
